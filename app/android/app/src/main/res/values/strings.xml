@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PROJECT AR</string>
+    <string name="title_activity_main">PROJECT AR</string>
+    <string name="package_name">com.projectar.app</string>
+    <string name="custom_url_scheme">com.projectar.app</string>
+</resources>
